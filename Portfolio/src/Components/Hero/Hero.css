@@ -1,0 +1,134 @@
+.hero {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  min-height: 100vh;
+  padding: 100px 5%;
+  text-align: center;
+}
+
+.profile-img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--glass-border);
+  box-shadow: 0 0 30px rgba(102, 252, 241, 0.4);
+  margin-bottom: 20px;
+  filter: drop-shadow(0px 10px 20px rgba(0,0,0,0.5));
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 25px;
+  color: var(--text-main);
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-3));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-desc {
+  font-size: 20px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+  max-width: 700px;
+}
+
+.hero-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.hero-btn {
+  text-decoration: none;
+  padding: 15px 35px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+}
+
+.hero-btn.primary {
+  background: var(--accent-1);
+  color: var(--bg-color);
+  box-shadow: 0 5px 15px rgba(102, 252, 241, 0.3);
+}
+
+.hero-btn.primary:hover {
+  background: var(--accent-3);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(69, 162, 158, 0.5);
+}
+
+.hero-btn.secondary {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-main);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(10px);
+}
+
+.hero-btn.secondary:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-3px);
+}
+
+.hero-btn.outline {
+  background: transparent;
+  color: var(--accent-1);
+  border: 2px solid var(--accent-1);
+}
+
+.hero-btn.outline:hover {
+  background: rgba(102, 252, 241, 0.1);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 120px 5% 60px;
+  }
+  
+  .profile-img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero-desc {
+    font-size: 18px;
+  }
+
+  .hero-action {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
